@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+.custom-carousel .slick-dots li button {
+  background: #cbd5e1 !important;
+  border-radius: 4px;
+}
+.custom-carousel .slick-dots li.slick-active button {
+  background: #4f46e5 !important;
+  width: 24px;
+}
+.custom-carousel .slick-dots {
+  bottom: 40px;
+}
